@@ -4,6 +4,8 @@
   initial-value: 0;
 }
 
+video, canvas, img { image-rendering: pixelated; }
+
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
